@@ -1,14 +1,17 @@
-# CipherScan 0.1 - Cipherst0ne (Pty) Ltd proprietary engine workspace
-[workspace]
-resolver = "2"
-members = ["crates/ciphercore", "applications/cipher-cli"]
+[package]
+name = "ciphercore"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "CipherScan native cryptographic discovery engine (Cipherst0ne proprietary)"
 
-[workspace.package]
-version = "0.1.0"
-edition = "2021"
-authors = ["Cipherst0ne (Pty) Ltd <sales@cipherst0ne.co.za>"]
-license = "LicenseRef-Proprietary"
-
-[profile.release]
-opt-level = 2
-lto = "thin"
+[dependencies]
+pem = "3"
+x509-parser = "0.16"
+time = { version = "0.3", features = ["formatting"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "logging", "std", "tls12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }

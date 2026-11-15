@@ -1,0 +1,15 @@
+CipherScan - Native Linux Cryptographic Discovery
+Copyright (c) 2026 Cipherst0ne (Pty) Ltd. All rights reserved.
+
+Proprietary and confidential. This software is licensed, not sold.
+Copying, distribution, modification, decompilation or reverse
+engineering without a written licence from Cipherst0ne (Pty) Ltd is
+prohibited. The internal asset model, algorithm catalogue, rule set
+and correlation logic are the commercial asset of Cipherst0ne.
+
+Commercial and evaluation licensing: sales@cipherst0ne.co.za
+https://cipherst0ne.co.za
+
+Third-party dependencies are used under their own open-source
+licences (Apache-2.0 / MIT); the audit register is maintained in
+docs/ per the CipherScan Enterprise specification.

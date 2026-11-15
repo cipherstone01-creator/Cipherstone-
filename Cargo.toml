@@ -1,0 +1,14 @@
+# CipherScan 0.1 - Cipherst0ne (Pty) Ltd proprietary engine workspace
+[workspace]
+resolver = "2"
+members = ["crates/ciphercore", "applications/cipher-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Cipherst0ne (Pty) Ltd <sales@cipherst0ne.co.za>"]
+license = "LicenseRef-Proprietary"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
